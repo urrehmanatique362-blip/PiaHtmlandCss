@@ -1,8 +1,7 @@
-
 * {
     margin: 0;
     padding: 0;
-   box-sizing: border-box;
+   
 }
 
 .contactus {
@@ -14,7 +13,7 @@
     padding: 20px 15px;
     writing-mode: vertical-rl;
     transform: rotate(180deg);
-    border-radius: 5px 0 0 5px;
+    border-radius: 0 5px 5px 0;
     border: none;
     z-index: 999;
     cursor: pointer;
@@ -58,7 +57,6 @@
     background-color: white;
 }
 
-
 .div1 {
     width: 100%;
     height: 100%;
@@ -68,13 +66,11 @@
     padding: 0 25px;
 }
 
-
 .img1 {
     width: 190px;
     height: auto;
     object-fit: contain;
 }
-
 
 .section1 {
     display: flex;
@@ -82,7 +78,6 @@
     justify-content: center;
     gap: 25px;
 }
-
 
 .section1 h5 {
     font-family: Arial, sans-serif;
@@ -92,23 +87,17 @@
     white-space: nowrap;
 }
 
-
-
-
-
 .section2 {
     display: flex;
     align-items: center;
     gap: 12px;
 }
 
-
 .img2 {
     width: 23px;
     height: 30px;
     cursor: pointer;
 }
-
 
 .btn1 {
      width: 149px;
@@ -120,8 +109,6 @@
     font-weight: bold;
     font-family: Arial, sans-serif;
 }
-
-
 
 .div3 {
     width: 100%;
@@ -170,7 +157,6 @@
     object-fit: cover;
 }
 
-
 @keyframes automatic {
     0%, 16% {
         transform: translateX(0);
@@ -197,7 +183,6 @@
     }
 }
 
-/* Slider arrows */
 .div3 .slider .arrows label {
     position: absolute;
     top: 50%;
@@ -219,7 +204,6 @@
     right: 15px;
 }
 
-
 #slide1:checked ~ .arrows .p1,
 #slide1:checked ~ .arrows .n1,
 #slide2:checked ~ .arrows .p2,
@@ -231,8 +215,9 @@
 #slide5:checked ~ .arrows .p5,
 #slide5:checked ~ .arrows .n5 {
     display: block;
+    background-color: transparent;
+    color: grey;
 }
-
 
 .div3 .booking-container {
     width: 80%;
@@ -241,8 +226,6 @@
     left: 10%;
     z-index: 5;
 }
-
-
 
 .div3 .booking-tabs {
     display: flex;
@@ -268,15 +251,11 @@
     color: #a18d0b;
 }
 
-
-
 .div3 .booking-form {
     width: 100%;
     background-color: white;
     padding: 40px 28px 28px;
 }
-
-
 
 .div3 .form-options {
     display: flex;
@@ -310,8 +289,6 @@
     accent-color: #006344;
 }
 
-
-
 .div3 .input-fields {
     display: flex;
     gap: 15px;
@@ -331,8 +308,6 @@
     font-size: 14px;
     color: #333;
 }
-
-
 
 .div3 .second-fields {
     display: flex;
@@ -362,8 +337,6 @@
     width: 13%;
 }
 
-
-
 .div3 .search-button {
     width: 50px;
     min-width: 50px;
@@ -383,7 +356,6 @@
     transform: rotate(-45deg);
 }
 
-
 .div4{
     max-width: 100%;
     margin-top: 30px;
@@ -392,7 +364,7 @@
 .section6{
     width: 100%;
     height: 60px;
-    background-color: gray;
+    background-color: white;
     display: flex;
     align-items: center;
     justify-content: center;
@@ -467,8 +439,6 @@
     }
 }
 
-
-
 .div5{
     width: 100%;
     background-color: rgb(238, 231, 231);
@@ -490,6 +460,10 @@ display: flex;
 }
 .card1{
     margin-left: 35px;
+    background-color: white;
+    border-radius: 20px 20px 20px 20px;
+    margin-bottom: 70px;
+    
 }
 .card1 h3{
     color:rgb(0, 99, 65);
@@ -499,8 +473,8 @@ display: flex;
 .card1 p{
     width: 220px;
     margin-left: 5px;
+    padding-bottom: 15px;
 }
-
 
     
 .card1:hover {
@@ -512,7 +486,6 @@ display: flex;
 .card1:hover p{
         color: goldenrod;
     }
-
 
 .div6{
     width: 100%;
@@ -726,8 +699,9 @@ display: flex;
     height: 370px;
     margin-top: 0;
     background-image: linear-gradient(
-    rgba(0, 100, 65, 0.65),
-    rgba(0, 100, 65, 0.65)
+    90deg,
+            rgba(160, 160, 90, 0.65),
+            rgba(0, 105, 65, 0.85)
 ), url("./images/piasub.png");
 }
 .section10{
@@ -753,9 +727,10 @@ margin-top: 50px;
 font-size: 15px;
 font-weight: bold;
 padding: 10px 15px;
+border-radius: 5px;
+background-color: white;
+border-color: white;
 }
-
-
 
 .div8 {
     width: 100%;
@@ -977,25 +952,18 @@ background-image: linear-gradient(rgba(128,128,128,0.3), rgba(128,128,128,0.3)),
     display: block;
 }
 
-
-
-
 .footer {
     width: 100%;
     min-height: 700px;
     height: auto;
 
-    background-image:
-    url("./images/Mint Calligraphic Watermark on White.png");
-
+    background-image: url("./images/Mint Calligraphic Watermark on White.png");
     background-repeat: no-repeat;
-    background-position: right center;
-    background-size: cover;
-
-    overflow: visible;
+   background-position: right 0 bottom 30px;
+    background-size: 1500px auto !important;
+    background-color: white;
+    overflow: hidden;
 }
-
-
 
 .foot1 {
     width: 100%;
@@ -1054,8 +1022,6 @@ background-image: linear-gradient(rgba(128,128,128,0.3), rgba(128,128,128,0.3)),
     color: goldenrod;
 }
 
-
-
 .foot2 {
     width: 100%;
     margin-top: 30px;
@@ -1097,7 +1063,6 @@ background-image: linear-gradient(rgba(128,128,128,0.3), rgba(128,128,128,0.3)),
     height: 16px;
     object-fit: contain;
 }
-
 
 .foot3 {
     width: 100%;
@@ -1152,7 +1117,6 @@ background-image: linear-gradient(rgba(128,128,128,0.3), rgba(128,128,128,0.3)),
     color: goldenrod;
 }
 
-
 .footer-bottom {
     width: 97%;
     margin: 15px auto 0;
@@ -1165,8 +1129,6 @@ background-image: linear-gradient(rgba(128,128,128,0.3), rgba(128,128,128,0.3)),
     width: 100%;
     flex: none;
 }
-
-
 
 .dropdown-arrow {
     width: 48px;
@@ -1188,9 +1150,6 @@ background-image: linear-gradient(rgba(128,128,128,0.3), rgba(128,128,128,0.3)),
     transform: translate(-50%, -50%);
 }
 
-
-
-
 .footer .copyright {
     text-align: center;
     margin: 55px 0 25px;
@@ -1199,7 +1158,6 @@ background-image: linear-gradient(rgba(128,128,128,0.3), rgba(128,128,128,0.3)),
     font-size: 14px;
 }
 
-
 html,
 body {
     width: 100%;
@@ -1207,20 +1165,14 @@ body {
     overflow-x: clip;
 }
 
-* {
-    box-sizing: border-box;
-}
+
 
 img,
 video {
     max-width: 100%;
 }
 
-
-
-
 @media (max-width: 992px) {
-
 
     .nav1 {
         height: 85px;
@@ -1297,7 +1249,6 @@ video {
         font-size: 12px;
     }
 
-
     .div4 {
         width: 100%;
     }
@@ -1317,7 +1268,6 @@ video {
     .section7 {
         height: 220px;
     }
-
 
     .section8 {
         flex-wrap: wrap;
@@ -1339,8 +1289,6 @@ video {
     .card1 p {
         width: 100%;
     }
-
-
 
     .div6 {
         height: auto;
@@ -1376,7 +1324,6 @@ video {
         height: 535px;
     }
 
-
     .div7 {
         height: auto;
         min-height: 300px;
@@ -1401,8 +1348,6 @@ video {
     .section10 button {
         margin-top: 20px;
     }
-
-
 
     .div8 {
         height: auto;
@@ -1442,7 +1387,6 @@ video {
         margin-top: 15px;
     }
 
-
     .div9 {
         width: 100%;
         height: auto;
@@ -1469,7 +1413,6 @@ video {
         margin: 30px auto;
     }
 
-
     .section14 {
         flex-wrap: wrap;
         justify-content: flex-start;
@@ -1493,9 +1436,7 @@ video {
 
 }
 
-
 @media (max-width: 768px) {
-
 
     .nav1 {
         position: relative;
@@ -1530,8 +1471,6 @@ video {
     .section2 {
         justify-content: center;
     }
-
-
 
     .div3 {
         margin-top: 0;
@@ -1595,8 +1534,6 @@ video {
         width: calc(33.33% - 10px);
     }
 
-
-
     .section6 {
         gap: 15px;
         justify-content: center;
@@ -1610,8 +1547,6 @@ video {
         height: 180px;
     }
 
-
-
     .section8 {
         flex-direction: column;
         align-items: center;
@@ -1621,8 +1556,6 @@ video {
     .card1 {
         width: 90%;
     }
-
-
 
     .section9 {
         flex-direction: column;
@@ -1647,8 +1580,6 @@ video {
         height: 350px;
     }
 
-
-
     .section10 {
         width: 90%;
     }
@@ -1661,8 +1592,6 @@ video {
         font-size: 14px;
         line-height: 1.5;
     }
-
-
 
     .section11 {
         flex-direction: column;
@@ -1680,7 +1609,6 @@ video {
     .video-box video {
         height: 230px;
     }
-
 
     .section12 h4 {
         font-size: 26px;
@@ -1703,7 +1631,6 @@ video {
         font-size: 24px;
     }
 
-
    
 
     .section14 {
@@ -1725,10 +1652,7 @@ video {
 
 }
 
-
-
 @media (max-width: 480px) {
-
 
     .div1 {
         gap: 12px;
@@ -1746,8 +1670,6 @@ video {
         width: 115px;
     }
 
-
-
     .contactus {
         top: 40%;
         padding: 12px 8px;
@@ -1764,8 +1686,6 @@ video {
         height: 27px;
     }
 
-
-
     .div3 .slider {
         height: 220px;
     }
@@ -1778,8 +1698,6 @@ video {
         padding: 8px 12px;
         font-size: 18px;
     }
-
-
 
     .div3 .booking-container {
         width: 100%;
@@ -1837,7 +1755,6 @@ video {
         height: 42px;
     }
 
-
     .section6 {
         gap: 12px;
     }
@@ -1850,17 +1767,12 @@ video {
         height: 150px;
     }
 
-
-
     .div5 h1,
     .div6 h1,
     .div8 h1 {
         font-size: 27px;
         margin: 25px 12px 20px;
     }
-
-
-
 
     .card1 {
         width: 92%;
@@ -1870,7 +1782,6 @@ video {
         width: 100%;
         height: auto;
     }
-
 
     
 
@@ -1898,8 +1809,6 @@ video {
         width: 180px;
     }
 
-
-
     .section10 h1 {
         font-size: 22px;
     }
@@ -1907,7 +1816,6 @@ video {
     .section10 p {
         font-size: 13px;
     }
-
 
     
 
@@ -1925,7 +1833,6 @@ video {
     .video-box video {
         height: 190px;
     }
-
 
     
 
@@ -1945,8 +1852,7 @@ video {
         width: 115px;
     }
 
-
-    /* FOOTER */
+    
 
     .section14 {
         padding: 20px 5%;
@@ -1981,3 +1887,396 @@ video {
     }
 
 }
+
+@media (max-width: 768px) {
+
+    .div3 .booking-container {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .div3 .booking-form {
+        order: 1;
+        width: 100%;
+    }
+
+    .div3 .booking-tabs {
+        order: 2;
+        display: flex;
+        flex-direction: column;
+        flex-wrap: nowrap;
+        width: 100%;
+        height: auto;
+    }
+
+    .div3 .booking-tabs button {
+        display: block;
+        width: 100%;
+        min-width: 100%;
+        min-height: 50px;
+        height: 50px;
+        flex: 0 0 50px;
+        border-right: none;
+        border-bottom: 2px solid white;
+        font-size: 14px;
+    }
+
+}
+
+@media (min-width: 481px) and (max-width: 768px) {
+
+    .section8 {
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: flex-start;
+        gap: 25px;
+        padding: 0 20px 25px;
+        box-sizing: border-box;
+    }
+
+    .card1 {
+        width: 100%;
+        margin: 0;
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+        height: auto;
+        box-sizing: border-box;
+        overflow: hidden;
+    }
+
+    .card1 img {
+        width: 100%;
+        max-width: 100%;
+        height: 360px;
+        display: block;
+        object-fit: cover;
+        border-radius: 20px 20px 0 0;
+    }
+
+    .card1 h3 {
+        width: auto;
+        margin: 12px 15px 10px;
+    }
+
+    .card1 p {
+        width: auto;
+        margin: 0 15px;
+        padding-bottom: 18px;
+    }
+
+}
+
+.card2,
+.card3,
+.card4,
+.card5,
+.card6 {
+    position: relative;
+}
+
+.card2 .offer-actions,
+.card3 .offer-actions,
+.card4 .offer-actions,
+.card5 .offer-actions,
+.card6 .offer-actions {
+    position: absolute;
+    left: 0;
+    bottom: 12px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(16px);
+    transition: opacity 0.3s ease, transform 0.3s ease, visibility 0.3s ease;
+    z-index: 5;
+}
+
+.card2:hover .offer-actions,
+.card3:hover .offer-actions,
+.card4:hover .offer-actions,
+.card5:hover .offer-actions,
+.card6:hover .offer-actions,
+.card2:focus-within .offer-actions,
+.card3:focus-within .offer-actions,
+.card4:focus-within .offer-actions,
+.card5:focus-within .offer-actions,
+.card6:focus-within .offer-actions {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+.offer-actions .book-btn {
+    display: block;
+    width: 90%;
+    min-height: 36px;
+    padding: 9px 12px;
+    background-color: rgb(0, 99, 65);
+    color: white;
+    border: none;
+    border-radius: 3px;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    text-align: center;
+    cursor: pointer;
+}
+
+.offer-actions .details-btn {
+    display: inline-block;
+    color: white;
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+    text-align: center;
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+@media (hover: none) and (max-width: 768px) {
+    .card2 .offer-actions,
+    .card3 .offer-actions,
+    .card4 .offer-actions,
+    .card5 .offer-actions,
+    .card6 .offer-actions {
+        opacity: 1;
+        visibility: visible;
+        transform: translateY(0);
+    }
+}
+
+.section9 {
+    width: 100%;
+    height: auto;
+    display: flex;
+    align-items: flex-start;
+    justify-content: flex-start;
+    gap: 30px;
+    overflow: visible;
+}
+
+.section9 > .offers-left {
+    width: 333px;
+    flex: 0 0 333px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.section9 > .card4 {
+    width: 250px;
+    height: 570px;
+    flex: 0 0 250px;
+    margin: 0;
+}
+
+.section9 > .offers-right {
+    width: 700px;
+    flex: 0 0 700px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.offers-left .card2,
+.offers-left .card3 {
+    width: 333px;
+    height: 280px;
+    margin: 0;
+}
+
+.offers-right .card5 {
+    width: 700px;
+    height: 200px;
+    margin: 0;
+}
+
+.offers-right .card6 {
+    width: 700px;
+    height: 360px;
+    margin: 0;
+}
+
+.card2,
+.card3,
+.card4,
+.card5,
+.card6 {
+    position: relative;
+    flex-shrink: 0;
+}
+
+.card2 img,
+.card3 img,
+.card4 img,
+.card5 img,
+.card6 img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+}
+
+.card2info,
+.card3info,
+.card4info,
+.card5info,
+.card6info {
+    z-index: 2;
+}
+
+.card2 .offer-actions,
+.card3 .offer-actions,
+.card4 .offer-actions,
+.card5 .offer-actions,
+.card6 .offer-actions {
+    position: absolute;
+    left: 0;
+    bottom: 12px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(16px);
+    transition: opacity 0.3s ease, transform 0.3s ease, visibility 0.3s ease;
+    z-index: 5;
+}
+
+.card2:hover .offer-actions,
+.card3:hover .offer-actions,
+.card4:hover .offer-actions,
+.card5:hover .offer-actions,
+.card6:hover .offer-actions,
+.card2:focus-within .offer-actions,
+.card3:focus-within .offer-actions,
+.card4:focus-within .offer-actions,
+.card5:focus-within .offer-actions,
+.card6:focus-within .offer-actions {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+.offer-actions .book-btn {
+    display: block;
+    width: 90%;
+    min-height: 36px;
+    padding: 9px 12px;
+    background-color: rgb(0, 99, 65);
+    color: white;
+    border: none;
+    border-radius: 3px;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    text-align: center;
+    cursor: pointer;
+}
+
+.offer-actions .details-btn {
+    display: inline-block;
+    color: white;
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+    text-align: center;
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+@media (max-width: 1100px) {
+    .section9 {
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+        padding: 0 15px;
+    }
+
+    .section9 > .offers-left,
+    .section9 > .offers-right,
+    .section9 > .card4 {
+        width: 100%;
+        max-width: 700px;
+        flex: none;
+    }
+
+    .offers-left .card2,
+    .offers-left .card3,
+    .section9 > .card4,
+    .offers-right .card5,
+    .offers-right .card6 {
+        width: 100%;
+        height: 260px;
+        margin: 0;
+    }
+
+    .section9 > .card4 {
+        height: 350px;
+    }
+
+    .card2 .offer-actions,
+    .card3 .offer-actions,
+    .card4 .offer-actions,
+    .card5 .offer-actions,
+    .card6 .offer-actions {
+        opacity: 1;
+        visibility: visible;
+        transform: translateY(0);
+    }
+}
+
+@media (max-width: 480px) {
+    .section9 {
+        padding: 0 12px;
+        gap: 15px;
+    }
+
+    .offers-left,
+    .offers-right {
+        gap: 15px;
+    }
+
+    .offers-left .card2,
+    .offers-left .card3,
+    .section9 > .card4,
+    .offers-right .card5,
+    .offers-right .card6 {
+        height: 220px;
+    }
+
+    .section9 > .card4 {
+        height: 280px;
+    }
+
+    .card2info,
+    .card3info,
+    .card4info,
+    .card5info,
+    .card6info {
+        width: 180px;
+    }
+
+    .card2 .offer-actions,
+    .card3 .offer-actions,
+    .card4 .offer-actions,
+    .card5 .offer-actions,
+    .card6 .offer-actions {
+        bottom: 8px;
+        gap: 5px;
+    }
+
+    .offer-actions .book-btn {
+        min-height: 32px;
+        padding: 7px 10px;
+    }
+
+    .offer-actions .details-btn {
+        font-size: 13px;
+    }
+}
+
